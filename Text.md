@@ -8,3 +8,5 @@ To switch between Area Type and Point Type click the button on the right side of
 # Convert Two Columns As Area Type
 
 Select a Area Type Type > Area Type Options
+
+## Hold shift key to add multiple objects to selection
