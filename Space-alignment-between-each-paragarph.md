@@ -1,0 +1,1 @@
+Aligning space between each paragraph use **Shift Key with Down Arrow**
